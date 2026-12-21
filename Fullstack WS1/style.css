@@ -1,0 +1,100 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* Header */
+header {
+    background-color: #2c3u50;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Navigation using Flexbox */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    background-color: #34495e;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+/* Main layout using Grid */
+main {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+
+.content, aside {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* Cards using Flexbox */
+.cards {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: stretch;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: #eaf2f8;
+    padding: 20px;
+    flex: 1;
+    min-width: 150px;
+    border-radius: 8px;
+}
+
+.card:hover {
+    background-color: #d6eaf8;
+}
+
+/* Images */
+img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Footer */
+footer {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Mobile responsive design */
+@media (max-width: 768px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+}
+s
